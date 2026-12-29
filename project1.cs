@@ -5,7 +5,7 @@ namespace Project
     {
         static void Main()
         {
-            System.Console.WriteLine("Test2");
+            System.Console.WriteLine("Test3");
         }
     }
 }
