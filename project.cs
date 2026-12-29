@@ -5,6 +5,7 @@ namespace Project
     static void Main(string[] args)
     {
         Console.WriteLine("Привет");
+        System.Console.WriteLine("Привет1");
         Console.ReadKey();
     }
     }
