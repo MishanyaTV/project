@@ -1,2 +1,11 @@
 using System;
-namespace
+namespace Project
+{
+    class Hello
+    {
+        static void Main()
+        {
+            System.Console.WriteLine("Test");
+        }
+    }
+}
